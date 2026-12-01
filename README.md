@@ -200,7 +200,7 @@ otherwise ₹ and emoji output can raise UnicodeEncodeError.
     was deleted; then repeat, type `RESET`, press **Confirm reset**. The app should land back on the
     first onboarding question with a success message naming the new file in `database_backups/`.
 
-## Known limitations (honest list)
+## Known limitations 
 
 - **NL quick-add**: only the first amount per clause becomes a transaction when there is no
   separator (“spent 200 on lunch 100 on petrol” drops the second); dates spoken in quick-add are
